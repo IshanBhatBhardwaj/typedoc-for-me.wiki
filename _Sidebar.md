@@ -1,4 +1,4 @@
-📘 Wiki Contents
+Wiki Contents
 
 [[Home]]
 
