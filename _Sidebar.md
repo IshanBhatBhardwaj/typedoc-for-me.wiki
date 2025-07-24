@@ -8,17 +8,17 @@
 <summary>
 Classes
 </summary>
-  - [[AbstractHeap]]
-  - [[LinkedList]]
-  - [[MaxHeap]]
-  - [[MinHeap]]
-  - [[Queue]]
+  - [[Class.AbstractHeap]]
+  - [[Class.LinkedList]]
+  - [[Class.MaxHeap]]
+  - [[Class.MinHeap]]
+  - [[Class.Queue]]
 </details>
 
 <details>
 <summary>
 Functions
 </summary>
-  - [[asCircular]]
+  - [[Function.asCircular]]
 </details>
 
