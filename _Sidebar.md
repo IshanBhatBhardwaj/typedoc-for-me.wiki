@@ -1,82 +1,16 @@
-Here is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side barHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side barHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side barHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
-fdsafsdaHere is a side bar
+### 📘 Wiki Contents
+
+- [[Home]]
+
+### 🧱 Classes
+  - [[Class.AbstractHeap]]
+  - [[Class.LinkedList]]
+  - [[Class.MaxHeap]]
+  - [[Class.MinHeap]]
+  - [[Class.Queue]]
+
+### ⚙️ Functions
+  - [[Function.asCircular]]
+
+### 📄 Other Pages
+- [[API Reference]]
