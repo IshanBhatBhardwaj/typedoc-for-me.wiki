@@ -12,11 +12,13 @@ Classes
   - [[Class.LinkedList]]
   - [[Class.MaxHeap]]
   - [[Class.MinHeap]]
-  - [[Class.Queue]]</details>
+  - [[Class.Queue]]
+</details>
 
 <details>
 <summary>
 Functions
 </summary>
-  - [[Function.asCircular]]</details>
+  - [[Function.asCircular]]
+</details>
 
