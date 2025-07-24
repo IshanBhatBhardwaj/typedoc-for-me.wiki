@@ -5,14 +5,14 @@
 - [[API Reference]]
 
 ### 🧱 Classes
-  - [[AbstractHeap]]
-  - [[LinkedList]]
-  - [[MaxHeap]]
-  - [[MinHeap]]
-  - [[Queue]]
+  - [[Class.AbstractHeap]]
+  - [[Class.LinkedList]]
+  - [[Class.MaxHeap]]
+  - [[Class.MinHeap]]
+  - [[Class.Queue]]
 
 ### ⚙️ Functions
-  - [[asCircular]]
+  - [[Function.asCircular]]
 
 ### 📄 Other Pages
   - (None)
