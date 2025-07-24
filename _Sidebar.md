@@ -4,12 +4,15 @@
 
 - [[API Reference]]
 
-### 🧱 Classes
+
+<details>
+<summary>### 🧱 Classes</summary>
   - [[Class.AbstractHeap]]
   - [[Class.LinkedList]]
   - [[Class.MaxHeap]]
   - [[Class.MinHeap]]
   - [[Class.Queue]]
+</details>
 
 ### ⚙️ Functions
   - [[Function.asCircular]]
